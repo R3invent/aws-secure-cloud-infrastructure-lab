@@ -1,0 +1,37 @@
+
+# Phase 1: AWS Account Security & Environment Setup
+
+## Project
+AWS Secure Cloud Infrastructure & Monitoring Lab
+
+## Objectives
+- Secure AWS root account access.
+- Configure multi-factor authentication (MFA).
+- Review IAM users, roles, and permissions.
+- Configure AWS billing notifications.
+- Establish secure administrative access.
+
+## Security Implementation
+
+| Security Control | Status |
+|---|---|
+| Root MFA enabled | Pending |
+| IAM permissions reviewed | Pending |
+| Administrative access reviewed | Pending |
+| Billing budget configured | Pending |
+| Free Tier alerts enabled | Pending |
+| AWS account security reviewed | Pending |
+
+## Skills Demonstrated
+- AWS Identity and Access Management (IAM)
+- Multi-Factor Authentication
+- Least-Privilege Access
+- AWS Account Administration
+- AWS Cost Management
+- Cloud Security Fundamentals
+
+## Lessons Learned
+Document your findings and any challenges encountered here.
+
+## Evidence
+Add screenshots of completed configurations.
